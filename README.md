@@ -5,16 +5,16 @@ Built on Cloudflare Workers with dual access: direct HTTP REST endpoints (x402 v
 
 🔗 Live Endpoints
 
-• Service Manifest & x402 Discovery: https://workers.dev
-• MCP Endpoint (Streamable HTTP): https://workers.dev
-• OpenAPI Specification: https://workers.dev
-• Well-Known x402 Manifest: https://workers.dev
+• Service Manifest & x402 Discovery: https://argento-mcp-x402.gifted-judge.workers.dev
+• MCP Endpoint (Streamable HTTP): https://argento-mcp-x402.gifted-judge.workers.dev/mcp
+• OpenAPI Specification: https://argento-mcp-x402.gifted-judge.workers.dev/openapi.json
+• Well-Known x402 Manifest: https://argento-mcp-x402.gifted-judge.workers.dev/.well-known/x402.json
 
 💳 Payment Details (x402 Protocol)
 
 • Network: Base Mainnet (eip155:8453)
 • Currency: USDC (0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913)
-• Facilitator: https://payai.network
+• Facilitator: https://facilitator.payai.network
 • Recipient Wallet: 0x2D2eC269Fd328E81ed2aD65C79345afF1f649437
 
 🛠️ Available Tools (REST & MCP)
@@ -39,7 +39,7 @@ ping
 
 ⚡ Quick Example (REST + x402)
 
-bash
-curl -i "https://workers.dev"
-Usa el código con precaución.
+curl -i "https://argento-mcp-x402.gifted-judge.workers.dev"
+
+
 Returns HTTP/1.1 402 Payment Required with standard x402 payment requirements for autonomous AI agents.
